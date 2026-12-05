@@ -1,0 +1,1 @@
+[{"id":"pickaxe","name":"Picareta de pedra","cost":{"wood":3,"stone":2},"gives":{"pickaxe":1}},{"id":"shelter","name":"Parede de madeira","cost":{"wood":2},"gives":{"shelter":4}},{"id":"campfire","name":"Fogueira","cost":{"wood":4,"stone":2},"gives":{"campfire":1}},{"id":"spear","name":"Lança de madeira","cost":{"wood":5,"stone":1},"gives":{"spear":1}}]

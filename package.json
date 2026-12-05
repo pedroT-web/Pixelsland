@@ -1,0 +1,9 @@
+{
+  "name": "pixel-island-survival",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev":"vite","build":"vite build","preview":"vite preview","server":"node server/index.js","test":"vitest run"},
+  "dependencies": {"@google/genai":"latest","@vitejs/plugin-react":"latest","cors":"^2.8.5","dotenv":"^16.4.7","express":"^4.21.2","helmet":"^8.0.0","lucide-react":"latest","phaser":"^3.90.0","react":"^18.3.1","react-dom":"^18.3.1"},
+  "devDependencies": {"vite":"^8.0.0","vitest":"^4.0.0","supertest":"^7.0.0"}
+}
